@@ -6,6 +6,8 @@
 
 CAMERA_ODM_PATCHED := vendor/oplus/camera-blobs/devices/lemonadep/odm
 
+PRODUCT_PACKAGES += OplusCameraUkrainianOverlay
+
 PRODUCT_COPY_FILES += \
     $(CAMERA_ODM_PATCHED)/etc/camera/CameraHWConfiguration.config:$(TARGET_COPY_OUT_ODM)/etc/camera/CameraHWConfiguration.config \
     $(CAMERA_ODM_PATCHED)/etc/camera/config/camera_unit_config:$(TARGET_COPY_OUT_ODM)/etc/camera/config/camera_unit_config \
