@@ -1,8 +1,21 @@
 diff --git a/odm/etc/camera/config/oplus_camera_config b/odm/etc/camera/config/oplus_camera_config
-index 35f72fafd6b45d4d1bd3e658f855a72ea0dcf84c..3b5c350fa43466e47c7a1eacde3a2de0c9b5c785 100644
+index 35f72fafd6b45d4d1bd3e658f855a72ea0dcf84c..413abbc98d14737e79fe94dd81042c2ad19cd6ab 100644
 --- a/odm/etc/camera/config/oplus_camera_config
 +++ b/odm/etc/camera/config/oplus_camera_config
-@@ -60,7 +60,7 @@
+@@ -20,6 +20,12 @@
+   "Count": "1",
+   "Value": "1"
+ },
++{
++  "VendorTag": "com.oplus.track.focus.default.closed",
++  "Type": "Byte",
++  "Count": "1",
++  "Value": "1"
++},
+ 
+ {
+   "VendorTag": "com.oplus.thermal.pause.video.preview.support",
+@@ -60,7 +66,7 @@
    "VendorTag": "com.oplus.fuji.style.filter.support",
    "Type": "Byte",
    "Count": "1",
@@ -11,7 +24,7 @@ index 35f72fafd6b45d4d1bd3e658f855a72ea0dcf84c..3b5c350fa43466e47c7a1eacde3a2de0
  },
  
  {
-@@ -109,7 +109,7 @@
+@@ -109,7 +115,7 @@
    "VendorTag": "com.oplus.feature.video.live.hdr.support",
    "Type": "Byte",
    "Count": "1",
@@ -20,7 +33,7 @@ index 35f72fafd6b45d4d1bd3e658f855a72ea0dcf84c..3b5c350fa43466e47c7a1eacde3a2de0
  },
  
  {
-@@ -123,7 +123,7 @@
+@@ -123,7 +129,7 @@
    "VendorTag": "com.oplus.feature.video.live.hdr.except.8k.support",
    "Type": "Byte",
    "Count": "1",
@@ -29,7 +42,7 @@ index 35f72fafd6b45d4d1bd3e658f855a72ea0dcf84c..3b5c350fa43466e47c7a1eacde3a2de0
  },
  
  {
-@@ -686,6 +686,13 @@
+@@ -686,6 +692,13 @@
    "Value": "0"
  },
  
@@ -43,7 +56,28 @@ index 35f72fafd6b45d4d1bd3e658f855a72ea0dcf84c..3b5c350fa43466e47c7a1eacde3a2de0
  {
    "VendorTag": "com.oplus.feature.super.text.support",
    "Type": "Byte",
-@@ -998,7 +1005,7 @@
+@@ -852,6 +865,20 @@
+   "VendorTag": "com.oplus.feature.auto.micro",
+   "Type": "Byte",
+   "Count": "1",
++  "Value": "0"
++},
++
++{
++  "VendorTag": "com.oplus.feature.qr.code.scanner.support",
++  "Type": "Byte",
++  "Count": "1",
++  "Value": "1"
++},
++
++{
++  "VendorTag": "com.oplus.feature.video.default.60fps.support",
++  "Type": "Byte",
++  "Count": "1",
+   "Value": "1"
+ },
+ 
+@@ -998,7 +1025,7 @@
    "VendorTag": "com.oplus.10bits.heic.encode.support",
    "Type": "Byte",
    "Count": "1",
@@ -52,7 +86,7 @@ index 35f72fafd6b45d4d1bd3e658f855a72ea0dcf84c..3b5c350fa43466e47c7a1eacde3a2de0
  },
  
  {
-@@ -1361,8 +1368,8 @@
+@@ -1361,8 +1388,8 @@
  {
    "VendorTag": "com.oplus.portrait.master.filter.type.list",
    "Type": "String",
@@ -63,7 +97,7 @@ index 35f72fafd6b45d4d1bd3e658f855a72ea0dcf84c..3b5c350fa43466e47c7a1eacde3a2de0
  },
  
  {
-@@ -1468,6 +1475,347 @@
+@@ -1468,6 +1495,347 @@
    "Type": "Byte",
    "Count": "1",
    "Value": "0"
